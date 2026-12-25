@@ -26,6 +26,10 @@ MindVault Skills 是一个面向 AI Agent 的开源技能集合，旨在让 AI �
 
 > 上表描述项目定位和目标。实际可用功能以仓库内各 Skill 的 `SKILL.md` 及其测试结果为准。
 
+## 已收录技能 · Available Skills
+
+- [Asset Save Router](skills/storage/asset-save-router/)：通用意图驱动文件归档：扫描、分类并推荐文档、代码、设计资产及其他文件的已有保存目录，经确认后保存。
+
 ## 目录与技能说明 · Repository Layout
 
 建议以分类组织独立 Skill。下面是目录组织示例，并不代表当前已完成的文件清单：
@@ -85,7 +89,7 @@ mindvault-skills/
 
 ## 许可证 · License
 
-本项目计划采用 MIT 许可证；具体授权以仓库最终发布的 `LICENSE` 文件为准。
+本项目采用 MIT 许可证，详见 [LICENSE](LICENSE)。
 
 ---
 
